@@ -27,3 +27,7 @@ resource "azurerm_resource_group" "leela" {
   name     = "leela-rg"
   location = "West Europe"
 }
+resource "azurerm_resource_group" "nela" {
+  name     = "nela-rg"
+  location = "West Europe"
+}
